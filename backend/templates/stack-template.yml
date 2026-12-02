@@ -217,7 +217,7 @@ services:
   # Plex library manager - collections, categories, cleanup automation
   # Helps organize Plex content into categories and automate maintenance
   maintainerr:
-    image: ghcr.io/jorenn92/maintainerr:latest
+    image: ghcr.io/maintainerr/maintainerr:latest
     container_name: maintainerr
     restart: unless-stopped
     ports:

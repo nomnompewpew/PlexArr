@@ -371,7 +371,7 @@ Built on top of these excellent projects:
 - [Lidarr](https://lidarr.audio/)
 - [Prowlarr](https://prowlarr.com/)
 - [Overseerr](https://overseerr.dev/)
-- [Maintainerr](https://github.com/jorenn92/Maintainerr)
+- [Maintainerr](https://github.com/Maintainerr/Maintainerr)
 - [NZBGet](https://nzbget.net/)
 - [Nginx Proxy Manager](https://nginxproxymanager.com/)
 - [WG-Easy](https://github.com/wg-easy/wg-easy)

@@ -101,7 +101,7 @@ export function generateCompose(config: PlexArrConfig): string {
 
   if (config.services.maintainerr.enabled) {
     services.maintainerr = {
-      image: 'ghcr.io/jorenn92/maintainerr:latest',
+      image: 'ghcr.io/maintainerr/maintainerr:latest',
       container_name: 'maintainerr',
       environment: env,
       ports: [`${config.services.maintainerr.port}:6246`],
